@@ -16,7 +16,11 @@ const userSchema = new Schema(
       trim: true,
     },
 
-    cart: [],
+    cart: {
+      type:[Types.ObjectId],
+      ref:'product',//name of product model
+      default:[]
+    },
   },
   {
     timestamps: true,

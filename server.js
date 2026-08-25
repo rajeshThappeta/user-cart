@@ -15,7 +15,7 @@ const port=process.env.PORT
 
 async function connectDB() {
   try {
-    await connect("mongodb://localhost:27017/user-cart");
+    await connect("mongodb://localhost:27017");
     console.log("DB Connected");
     app.listen(4000, () => console.log('server listening on 4000'));
   } catch (err) {
